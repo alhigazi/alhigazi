@@ -25,7 +25,7 @@ Prince Sattam bin Abdulaziz University, Al-Kharj, Saudi Arabia
 | Page | What it is | Open |
 |---|---|---|
 | **Academic website** | Research, publications, teaching and lecture materials | [alhigazi.github.io/Hegazi](https://alhigazi.github.io/Hegazi/) |
-| **مستكشف القرآن بحساب الجُمّل** · Quran Abjad Explorer | Abjad (gematria) value of every letter, word, verse, surah and juz of the Quran, with search, comparison and statistics | [Open the app](https://alhigazi.github.io/Quran-Abjad/) |
+| **Quran Abjad Explorer**<br>مستكشف القرآن بحساب الجُمّل | Abjad (gematria) value of every letter, word, verse, surah and juz of the Quran, with search, comparison and statistics | [Open the app](https://alhigazi.github.io/Quran-Abjad/) |
 | **Course-withdrawal fuzzy model** | Project page for the interpretable fuzzy rule-based model | [Open](https://alhigazi.github.io/course-withdrawal-fuzzy-rules/) |
 
 ## 💻 Code
