@@ -1,6 +1,7 @@
 <div align="center">
 
-# Mohamed Osman Ali Hegazi · محمد عثمان علي حجازي
+# Mohamed Osman Ali Hegazi
+### محمد عثمان علي حجازي
 
 **Professor of Computer Science (Data Science)**<br>
 Department of Computer Science, College of Computer Engineering & Sciences<br>
